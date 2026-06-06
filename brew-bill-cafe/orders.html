@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>brew-bill-cafe</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2 class="logo">BREW & BILL</h2>
+
+            <ul>
+
+                <li><a id="billingLink" href="billing.html">Billing</a></li>
+
+                <li><a id="ordersLink" href="orders.html">Orders</a></li>
+
+                <li><a id="dashboardLink" href="dashboard.html">Dashboard</a></li>
+
+                <li><a id="logoutLink" href="#">Logout</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+
+            <div class="orders-page">
+
+                <h1>Orders History</h1>
+
+                <div class="search-container">
+
+                    <input
+                        type="text"
+                        id="searchOrder"
+                        placeholder="Search by Order Id..."
+                    >
+
+                </div>
+
+
+                <!-- TOAST -->
+                <div id="toastMessage" class="toast-message">
+                    Order deleted successfully!
+                </div>
+
+
+                <!-- ORDERS -->
+                <div class="orders-container">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="toast"></div>
+
+    <script src="./js/auth.js"></script>
+    <script src="./js/toast.js"></script>
+    <script src="./js/orders.js"></script>
+    <script src="./js/sidebar.js"></script>
+
+</body>
+</html>

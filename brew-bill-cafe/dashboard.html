@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h2 class="logo">BREW & BILL</h2>
+
+            <ul>
+                
+                <li><a id="billingLink" href="billing.html">Billing</a></li>
+                <li><a id="ordersLink" href="orders.html">Orders</a></li>
+                <li><a id="dashboardLink" href="dashboard.html">Dashboard</a></li>
+                <li><a id="logoutLink" href="#">Logout</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <div class="top-bar">
+                <h1>Dashboard</h1>
+            </div>
+
+            <!-- Analytics Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <p id="totalRevenue">₹0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <p id="totalOrders">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Top Product</h3>
+                    <p id="topProduct">-</p>
+                </div>
+
+            </div>
+
+            <!-- Recent Orders Table (Optional) -->
+            <div class="recent-orders">
+
+                <h2>Recent Orders</h2>
+
+                <div class="search-box">
+
+                      <input 
+                       type="text"
+                       id="searchInput"
+                     placeholder="Search by product name..."
+                     >
+
+                    </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recentOrdersTable">
+
+                    </tbody>
+
+                </table>
+                 
+                <div id="ordersMessage" class="orders-message">
+    
+                    </div>
+            </div>
+
+        </div>
+
+    </div>
+
+      <div id="toast"></div>
+
+      <footer class="footer">
+
+                 <p>Built with ☕ by Prathap</p>
+
+                  </footer>
+
+              <script src="./js/auth.js"></script>    
+    <script src="./js/toast.js"></script>
+    <script src="./js/dashboard.js"></script>
+    <script src="./js/sidebar.js"></script>
+
+</body>
+
+</html>

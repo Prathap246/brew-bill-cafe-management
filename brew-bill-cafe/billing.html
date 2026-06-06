@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>brew-bill-cafe</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+       <div class="billing-container">
+            
+        <div class="sidebar">
+            <h2 class="logo">Brew & Bill</h2>
+         <ul>
+             <li><a id="dashboardLink" href="dashboard.html">Dashboard</a></li>
+             <li><a id="ordersLink" href="orders.html">orders</a></li>
+             <li><a id="billingLink" href="billing.html">Billing</a></li>
+             <li><a id="logoutLink" href="#">Logout</a></li>
+         </ul>
+        </div>
+
+        <div class="menu-section">
+              <h1>Cafe menu</h1>
+
+              <div class="products">
+
+                <div class="product-card">
+                       <h3>Cappuccio</h3>
+                        <p>₹120</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>latte</h3>
+                        <p>₹100</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>Mocha</h3>
+                        <p>₹100</p>
+                        <button>Add</button>
+                </div>
+                
+                <div class="product-card">
+                       <h3>Espresso</h3>
+                        <p>₹100</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>Americano</h3>
+                        <p>₹110</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>Doppio</h3>
+                        <p>₹120</p>
+                        <button>Add</button>
+                </div>
+
+
+                <div class="product-card">
+                       <h3>Burger</h3>
+                        <p>₹150</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>Sandwich</h3>
+                        <p>₹150</p>
+                        <button>Add</button>
+                </div>
+                <div class="product-card">
+                       <h3>Brownie</h3>
+                        <p>₹120</p>
+                        <button>Add</button>
+                </div>
+
+
+
+              </div>
+        </div>
+
+              <div class="cart-section">
+                <h2>Your Cart</h2>
+                <div class="cart-items">
+
+                </div>
+                <h3>Total : ₹0</h3>
+                <button class="checkout-btn">Checkout</button>
+                <button class="clear-cart-btn">Clear Cart</button>
+            </div>
+
+       </div>
+       <div class="modal-overlay">
+              <div class="checkout-modal">
+                     <h2>Order Successful &#9989</h2>
+                     <p class="modal-total">Total: ₹0</p>
+                     <button class="close-model-btn">Close</button>
+              </div>
+       </div>
+
+       <div id="toast"></div>
+
+       <script src="./js/auth.js"></script>
+       <script src="./js/toast.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="./js/sidebar.js"></script>
+</body>
+</html>

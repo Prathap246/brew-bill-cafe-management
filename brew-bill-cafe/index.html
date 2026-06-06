@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>brew-bill-cafe</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="overlay">
+                <div class="brand-content">
+                    <h1>Brew & Bill</h1>
+                    <p>Cafe Billing System</p>
+                </div>
+            </div>
+        </div>
+         
+        <div class="right-section">
+            <div class="login-box">
+                <h1>Welcome to Brew Billing</h1>
+                <p>Please Login to Continue</p>
+
+
+<form id="loginForm">
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Username"
+        required
+    >
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password"
+        required
+    >
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+
+<div id="toast"></div>
+         </div>
+            
+        </div>
+    </div>
+
+
+<script src="./js/toast.js"></script>
+
+<script src="./js/login.js"></script>
+</body>
+</html>
