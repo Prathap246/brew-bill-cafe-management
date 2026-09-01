@@ -229,7 +229,7 @@ checkOutButton.addEventListener("click", async () => {
         setTimeout(() => {
 
             window.location.href =
-            "dashboard.html";
+            "orders.html";
 
         }, 1500);
 
